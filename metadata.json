@@ -1,0 +1,6 @@
+{
+  "name": "Cadence Task Planner",
+  "description": "An adaptive Material 3 task planner inspired by Flutter craft, featuring intelligent daily scheduling, task breakdowns, and contextual Gemini AI suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

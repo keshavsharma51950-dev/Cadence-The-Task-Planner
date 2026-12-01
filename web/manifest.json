@@ -1,0 +1,11 @@
+{
+  "name": "Cadence Task Planner",
+  "short_name": "Cadence",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "description": "Adaptive Material 3 Flutter task planner with Gemini AI suggestions.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
